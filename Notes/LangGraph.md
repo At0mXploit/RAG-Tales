@@ -1,7 +1,4 @@
----
-tags:
----
-# LangGraph Complete Guide
+# LangGraph Notes
 
 ## Table of Contents
 
@@ -19,8 +16,8 @@ tags:
 12. [Multi-Agent Systems](#12-multi-agent-systems)
 13. [Agent Architectures](#13-agent-architectures)
 14. [Real-World Examples](#14-real-world-examples)
-15. [Best Practices](#15-best-practices)
-16. [Advanced Patterns](#16-advanced-patterns)
+15. [Advanced Patterns](#15-advanced-patterns)
+
 # 1. Introduction to LangGraph
 ### What is LangGraph?
 
